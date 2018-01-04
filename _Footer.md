@@ -1,1 +1,1 @@
-Calculadora feita por [https://github.com/millerscout](millerscout) e [DinoClouserDev](https://github.com/DinoClouserDev)
+Calculadora feita por [millerscout](https://github.com/millerscout) e [DinoClouserDev](https://github.com/DinoClouserDev)
